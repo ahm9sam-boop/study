@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://ahm9sam-boop.github.io/study/sitemap.xml
